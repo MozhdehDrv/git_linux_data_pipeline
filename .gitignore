@@ -1,0 +1,15 @@
+.venv/
+venv/
+
+
+__pycache__/
+*.py[cod]
+
+# archives with temp files
+
+*.tar.gz
+*.tmp
+*.log
+.DS_store
+
+.env
