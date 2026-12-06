@@ -1,0 +1,5 @@
+service,total_events,error_events,avg_duration_ms
+auth,5,1,228.0
+shop,4,1,386.25
+pay,4,2,515.0
+user,4,0,120.0
